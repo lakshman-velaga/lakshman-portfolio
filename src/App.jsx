@@ -30,19 +30,19 @@ const projects = [
     stack: ["React", "JavaScript", "CSS", "Vite"],
     note: "FRONTEND PROJECT",
     art: "kfc",
-    github: "",
-    live: ""
+    github: "https://github.com/lakshman-velaga/kfc-landing-page",
+    live: "https://kfc-landing-page-swart.vercel.app/"
   },
   {
     number: "02",
-    type: "REACT · TMDB API",
+    type: "REACT · JAVASCRIPT",
     title: "Movie Explorer",
-    description: "A React application for discovering popular movies and searching titles using the TMDB API, with reusable movie cards and interactive favourites.",
-    stack: ["React", "JavaScript", "TMDB API", "CSS"],
+    description: "A React app for browsing a sample movie catalog, searching by title, sorting by year, and opening movie details.",
+    stack: ["React", "JavaScript", "CSS"],
     note: "API INTEGRATION PROJECT",
     art: "movies",
-    github: "",
-    live: ""
+    github: "https://github.com/lakshman-velaga/movie-explorer",
+    live: "https://movie-explorer-silk-five.vercel.app/"
   },
   {
     number: "03",
@@ -52,8 +52,8 @@ const projects = [
     stack: ["React", "JavaScript", "REST API", "CSS"],
     note: "API INTEGRATION PROJECT",
     art: "recipe",
-    github: "",
-    live: ""
+    github: "https://github.com/lakshman-velaga/recipe-finder",
+    live: "https://recipe-finder-six-ebon.vercel.app/"
   }
 ];
 
@@ -296,7 +296,6 @@ function App() {
           <div className="section-label reveal-on-scroll"><span>03</span> SELECTED PROJECTS</div>
           <div className="section-heading projects-intro reveal-on-scroll">
             <h2>Built through<br/><em>curiosity & practice.</em></h2>
-            <p>Projects that demonstrate applied learning. Repository and live-demo links will be connected after we review and deploy the source projects.</p>
           </div>
 
           <div className="projects-grid">
@@ -313,14 +312,13 @@ function App() {
                   <p>{project.description}</p>
                   <div className="project-stack">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
                   <div className="project-footer">
-                    {project.github ? <a href={project.github} target="_blank" rel="noreferrer">GitHub <Github size={14}/></a> : <span>GitHub repository coming soon</span>}
-                    {project.live ? <a href={project.live} target="_blank" rel="noreferrer">Live demo <ExternalLink size={14}/></a> : <span>Live demo coming soon</span>}
+                    <a href={project.github} target="_blank" rel="noreferrer">View code <Github size={14}/></a>
+                    <a href={project.live} target="_blank" rel="noreferrer">Live demo <ExternalLink size={14}/></a>
                   </div>
                 </div>
               </article>
             ))}
           </div>
-          <p className="project-footnote">Project source repositories and live demos will be added after we review and deploy each project.</p>
         </section>
 
         <section className="content-section section-container contact-section" id="contact">
